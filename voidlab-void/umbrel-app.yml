@@ -1,0 +1,35 @@
+manifestVersion: 1
+id: voidlab-void
+storage:
+  dataRoot: data
+category: files
+name: VOID
+version: "0.1.0"
+tagline: Weather, feeds and todo lists on one page
+description: >-
+  VOID is a personal home page: the weather, an RSS reader and plain todo lists, in one fast app that installs on your phone and keeps working offline.
+
+
+  This version is the empty shell. It proves the app installs, loads offline and keeps its data across restarts.
+
+
+  VOID has no login of its own and does not use the Umbrel login. Anyone who can reach this port on your network can open it.
+releaseNotes: >-
+  First version: the installable shell.
+
+developer: r44x
+website: https://github.com/r44x/umbrel-voidlab
+dependencies: []
+repo: https://github.com/r44x/umbrel-voidlab
+support: https://github.com/r44x/umbrel-voidlab/issues
+
+port: 8713
+icon: https://raw.githubusercontent.com/r44x/umbrel-voidlab/main/voidlab-void/icon.png
+gallery: []
+path: ""
+
+defaultUsername: ""
+defaultPassword: ""
+
+submitter: r44x
+submission: https://github.com/r44x/umbrel-voidlab
