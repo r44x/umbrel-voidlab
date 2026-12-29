@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: VOID
-version: "0.3.7"
+version: "0.3.8"
 tagline: Weather, feeds and task lists on one page
 description: >-
   VOID is a personal home page: the weather, an RSS reader and plain task lists, in one fast app that installs on your phone and keeps working offline.
@@ -18,7 +18,7 @@ description: >-
 
   VOID has no login of its own and does not use the Umbrel login. Anyone who can reach this port on your network can open it.
 releaseNotes: >-
-  A refresh button in feeds checks every feed at once and says what it found. Status now sits at the end of Settings. The tab icon follows the accent colour, and labels no longer shift when they turn bold.
+  A polish pass: on wide screens the top bar lines up with the pages and both sit in the middle. Unread dots show only under "all" and "saved". Weather's refresh sits beside its time, and the reader's actions and "add" fields share one look.
 
 developer: r44x
 website: https://github.com/r44x/umbrel-voidlab
