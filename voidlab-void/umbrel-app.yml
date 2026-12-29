@@ -4,18 +4,21 @@ storage:
   dataRoot: data
 category: files
 name: VOID
-version: "0.1.0"
+version: "0.3.0"
 tagline: Weather, feeds and todo lists on one page
 description: >-
   VOID is a personal home page: the weather, an RSS reader and plain todo lists, in one fast app that installs on your phone and keeps working offline.
 
 
-  This version is the empty shell. It proves the app installs, loads offline and keeps its data across restarts.
+  Feeds: RSS and Atom in one list, newest first, with pictures, a reader, saved articles, and OPML import and export. Todos: several plain checklists you can reorder by dragging. Weather: saved places with current conditions, 24 hours and 7 days from Open-Meteo. Changes made offline are sent when the network returns, and open devices update each other live.
+
+
+  A copy of the database is kept for each of the last seven nights in the app's data folder.
 
 
   VOID has no login of its own and does not use the Umbrel login. Anyone who can reach this port on your network can open it.
 releaseNotes: >-
-  First version: the installable shell.
+  Adds the feed reader, todo lists, weather, the Home page and nightly backups.
 
 developer: r44x
 website: https://github.com/r44x/umbrel-voidlab
