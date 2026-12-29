@@ -1,6 +1,6 @@
-# Voidlab app store for Umbrel
+# VOID Lab app store for Umbrel
 
-A community app store with one app, VOID: weather, feeds and todo lists on one page.
+A community app store with one app, VOID: weather, feeds and task lists on one page.
 
 To use it, open the App Store on your Umbrel, choose Community App Stores from the menu, and add this repository's URL.
 
