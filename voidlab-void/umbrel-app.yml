@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: VOID
-version: "0.3.9"
+version: "0.3.10"
 tagline: Weather, feeds and task lists on one page
 description: >-
   VOID is a personal home page: the weather, an RSS reader and plain task lists, in one fast app that installs on your phone and keeps working offline.
@@ -18,7 +18,7 @@ description: >-
 
   VOID has no login of its own and does not use the Umbrel login. Anyone who can reach this port on your network can open it.
 releaseNotes: >-
-  A long press on the installed app's icon now offers four shortcuts: Add task, Lists, Weather and Feeds. A phone may need a day, or a reinstall of the app, before they appear.
+  Follow a Steam developer's own posts: paste its Steam page address, such as store.steampowered.com/developer/valve, into "add feed". Publisher, franchise and curator pages work too, and the feed is named after the developer.
 
 developer: r44x
 website: https://github.com/r44x/umbrel-voidlab
