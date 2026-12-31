@@ -4,13 +4,13 @@ storage:
   dataRoot: data
 category: files
 name: VOID
-version: "0.5.0"
+version: "0.5.1"
 tagline: Weather, feeds and task lists on one page
 description: >-
-  VOID is a personal home page: the weather, an RSS reader, plain task lists, and shelves for films, series and books, in one fast app that installs on your phone and keeps working offline.
+  VOID is a personal home page: the weather, an RSS reader and plain task lists, in one fast app that installs on your phone and keeps working offline.
 
 
-  Feeds: RSS and Atom in one list, newest first, with pictures, a reader, saved articles, and OPML import and export. Lists: several plain checklists; tasks and whole lists can be reordered by dragging. Weather: saved places with current conditions, 24 hours and 7 days from Open-Meteo. Culture: what you mean to watch and read and what you have, with posters and details from TMDB (with a free key of your own) and Open Library. Changes made offline are sent when the network returns, and open devices update each other live.
+  Feeds: RSS and Atom in one list, newest first, with pictures, a reader, saved articles, and OPML import and export. Lists: several plain checklists; tasks and whole lists can be reordered by dragging. Weather: saved places with current conditions, 24 hours and 7 days from Open-Meteo. Changes made offline are sent when the network returns, and open devices update each other live.
 
 
   A copy of the database is kept for each of the last seven nights in the app's data folder.
@@ -18,7 +18,7 @@ description: >-
 
   VOID has no login of its own and does not use the Umbrel login. Anyone who can reach this port on your network can open it.
 releaseNotes: >-
-  New section, Culture: one shelf for films and series and one for books, each with what is waiting and what you have watched or read. Titles are looked up as you type and keep their poster, maker and summary, offline too. Films and series need a free TMDB key, pasted in Settings; books need nothing.
+  Culture, the shelves for films, series and books added in 0.5.0, is removed again. Anything put on them, and a TMDB key if one was saved, is deleted by this update.
 
 developer: r44x
 website: https://github.com/r44x/umbrel-voidlab
