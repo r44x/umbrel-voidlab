@@ -11,7 +11,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: ghcr.io/r44x/void:0.3.16@sha256:8a3d99f9b0369758f11d329db3659a0d7a048d080a6d0b2f7a3e3a1e64f83fb7
+    image: ghcr.io/r44x/void:0.4.0@sha256:18f0e25e52a36b2425b0d24d1dc2f7c5256e202db923ff2f1c4954005a377c72
     restart: on-failure
     user: "1000:1000"
     init: true
