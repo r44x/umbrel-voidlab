@@ -4,13 +4,13 @@ storage:
   dataRoot: data
 category: files
 name: VOID
-version: "0.7.0"
+version: "0.8.0"
 tagline: Weather, feeds, task lists and a wall of things to keep
 description: >-
   VOID is a personal home page: the weather, an RSS reader, plain task lists and a wall of things to keep, in one fast app that installs on your phone and keeps working offline.
 
 
-  Feeds: RSS and Atom in one list, newest first, with pictures, a reader, saved articles, and OPML import and export. Lists: several plain checklists; tasks and whole lists can be reordered by dragging, several pasted lines become that many tasks, and a pasted picture becomes a line of its own. Weather: saved places with current conditions, 24 hours and 7 days from Open-Meteo. Vision: one wall for notes, links, pictures, music, video and other files, arranged by dragging, with tags and a filter by type. Changes made offline are sent when the network returns, and open devices update each other live.
+  Feeds: RSS and Atom in one list, newest first, with pictures, a reader, saved articles, and OPML import and export. Lists: several plain checklists; tasks and whole lists can be reordered by dragging, several pasted lines become that many tasks, and a pasted picture becomes a line of its own. Lists also holds Hardware, a page for what each of your machines is made of: rows of part and model, which a block copied from a spreadsheet fills in at once. Weather: saved places with current conditions, 24 hours and 7 days from Open-Meteo. Vision: one wall for notes, links, pictures, music, video and other files, arranged by dragging, with tags and a filter by type. Changes made offline are sent when the network returns, and open devices update each other live.
 
 
   A copy of the database is kept for each of the last seven nights in the app's data folder. The files on the Vision wall and the pictures in lists are kept beside the database and are not part of those nightly copies; Settings has a download of all of them.
@@ -18,7 +18,7 @@ description: >-
 
   VOID has no login of its own and does not use the Umbrel login. Anyone who can reach this port on your network can open it.
 releaseNotes: >-
-  New: pictures in lists. Paste a copied picture into a list's "add a task" field and it becomes a line of its own, with an optional caption and note; press it to see it at full size. Pictures need the server to be added, are kept with Vision's files outside the nightly copies, and come with "download everything" in Settings.
+  New: Hardware, a page inside Lists (the "lists · hardware" links at its top) for what each of your machines is made of. Machines are on the left in your own order, the open one on the right as rows of part and model with an optional note. Paste a block copied from a spreadsheet into "new hardware" to create a machine with all its rows; its first line is the name. It syncs, works offline and is in the nightly copies.
 
 developer: r44x
 website: https://github.com/r44x/umbrel-voidlab
