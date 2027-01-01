@@ -4,13 +4,13 @@ storage:
   dataRoot: data
 category: files
 name: VOID
-version: "0.11.0"
+version: "0.12.0"
 tagline: Weather, feeds, task lists and a wall of things to keep
 description: >-
   VOID is a personal home page: the weather, an RSS reader, plain task lists and a wall of things to keep, in one fast app that installs on your phone and keeps working offline.
 
 
-  Feeds: RSS and Atom in one list, newest first, with pictures, a reader, saved articles, and OPML import and export. Lists: several plain checklists; tasks and whole lists can be reordered by dragging, several pasted lines become that many tasks, and a pasted picture becomes a line of its own. Lists also holds four catalogues, each filled in at once by a block pasted from a spreadsheet: Hardware (what each machine is made of), Games (a collection by platform), Gym (programs of exercises, each with an optional looping clip of the movement) and Recipes (ingredients with their steps drawn beside them). Weather: saved places with current conditions, 24 hours and 7 days from Open-Meteo. Vision: one wall for notes, links, pictures, music, video and other files, arranged by dragging, with tags and a filter by type. Changes made offline are sent when the network returns, and open devices update each other live. Claude can be given access over MCP, behind a token made in Settings, to read and change lists, catalogues and feed marks from a chat.
+  Feeds: RSS and Atom in one list, newest first, with pictures, a reader, saved articles, and OPML import and export. Lists: several plain checklists; tasks and whole lists can be reordered by dragging, several pasted lines become that many tasks, and a pasted picture becomes a line of its own. Lists also holds five catalogues, each filled in at once by a block pasted from a spreadsheet: Hardware (what each machine is made of), Games (a collection by platform), Gym (programs of exercises, each with an optional looping clip of the movement), Recipes (ingredients with their steps drawn beside them) and Wardrobe (clothes by category, counted, with sizes and flags). Weather: saved places with current conditions, 24 hours and 7 days from Open-Meteo. Vision: one wall for notes, links, pictures, music, video and other files, arranged by dragging, with tags and a filter by type. Changes made offline are sent when the network returns, and open devices update each other live. Claude can be given access over MCP, behind a token made in Settings, to read and change lists, catalogues and feed marks from a chat.
 
 
   A copy of the database is kept for each of the last seven nights in the app's data folder. The files on the Vision wall and the pictures in lists are kept beside the database and are not part of those nightly copies; Settings has a download of all of them.
@@ -18,7 +18,7 @@ description: >-
 
   VOID has no login of its own and does not use the Umbrel login. Anyone who can reach this port on your network can open it.
 releaseNotes: >-
-  New: an exercise in Gym can carry a clip of the movement, a GIF or a short video (WebM, MP4), that loops without sound beside its name and opens large when pressed. Drop a file on an exercise, or open it and press "add clip". Clips up to 30 MB are kept on each device, so they play without the server. Fixed: exercises without sets and reps were drawn as headings, which made programs look unlike each other; every exercise now looks the same.
+  New: Wardrobe, a sub view of Lists for clothes by category. Each item has a count, a size and an optional flag (improve, find, give, to do); a category shows the sum of its counts and the page their total. On a wide screen every category is on one page, as in a spreadsheet; a phone shows one at a time. A wardrobe copied from a spreadsheet and pasted into "new category" makes every category with its items at once. Claude, over MCP, reads and writes counts and flags too. Also: the names of rows in every catalogue may now be 160 characters long.
 
 developer: r44x
 website: https://github.com/r44x/umbrel-voidlab
