@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: VOID
-version: "0.12.0"
+version: "0.12.1"
 tagline: Weather, feeds, task lists and a wall of things to keep
 description: >-
   VOID is a personal home page: the weather, an RSS reader, plain task lists and a wall of things to keep, in one fast app that installs on your phone and keeps working offline.
@@ -18,7 +18,7 @@ description: >-
 
   VOID has no login of its own and does not use the Umbrel login. Anyone who can reach this port on your network can open it.
 releaseNotes: >-
-  New: Wardrobe, a sub view of Lists for clothes by category. Each item has a count, a size and an optional flag (improve, find, give, to do); a category shows the sum of its counts and the page their total. On a wide screen every category is on one page, as in a spreadsheet; a phone shows one at a time. A wardrobe copied from a spreadsheet and pasted into "new category" makes every category with its items at once. Claude, over MCP, reads and writes counts and flags too. Also: the names of rows in every catalogue may now be 160 characters long.
+  New: a web address in a task or in its note ("https://…", "www.…") is now a link, underlined and opened in a tab of its own when pressed, on the lists page and on Home. Pressing anywhere else on the line still changes it, or ticks it on Home.
 
 developer: r44x
 website: https://github.com/r44x/umbrel-voidlab
