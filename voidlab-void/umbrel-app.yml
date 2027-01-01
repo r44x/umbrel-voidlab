@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: VOID
-version: "0.6.0"
+version: "0.6.1"
 tagline: Weather, feeds, task lists and a wall of things to keep
 description: >-
   VOID is a personal home page: the weather, an RSS reader, plain task lists and a wall of things to keep, in one fast app that installs on your phone and keeps working offline.
@@ -18,7 +18,7 @@ description: >-
 
   VOID has no login of its own and does not use the Umbrel login. Anyone who can reach this port on your network can open it.
 releaseNotes: >-
-  New: Vision, a fourth tab. One wall for notes, links, pictures, music, video and any other file, up to 500 MB each. Add by typing, pasting, dropping files on the window or sharing to VOID from another Android app. A link becomes a card with the page's title and picture; a link to a file is downloaded and kept. Drag cards to arrange them; hold a card on a phone, or right-click on a computer, for tags, download and delete. Filter by type or tag. The wall, its notes and small pictures can be read offline. Files are kept on the server outside the nightly copies; Settings shows the space they take and has a download of everything.
+  In Feeds, a right click on an article now opens the same menu as holding a finger on it: mark it read or unread, or save it for later, without opening it. With Shift held, a browser that allows it still shows its own menu.
 
 developer: r44x
 website: https://github.com/r44x/umbrel-voidlab
